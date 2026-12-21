@@ -1,4 +1,4 @@
-# STRIDE (Track) — Design & Architecture Document
+# STRIDE (Track)
 
 ## 1. Product Overview
 **STRIDE** (branded **Track** in the interface) is a high-contrast athletic running, route mapping, and workout tracking application designed for both mobile touch ergonomics and responsive multi-column desktop layouts. It supports persistent Light and Dark themes, metric/imperial unit switching (`km` / `mi`), interactive route exploration, custom workout creation, live run tracking, post-run activity saving, and athlete profile management.
